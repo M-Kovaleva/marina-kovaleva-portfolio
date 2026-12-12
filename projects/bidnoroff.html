@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BidNoroff: an auction site for Noroff students built with Vanilla JavaScript. A project by Marina Kovaleva.">
+  <title>BidNoroff | Marina Kovaleva</title>
+  <link href="../favicon_io/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+  <link href="../favicon_io/favicon-32x32.png" rel="icon" type="image/png" sizes="32x32">
+  <link href="../favicon_io/favicon-16x16.png" rel="icon" type="image/png" sizes="16x16">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../css/styles.css">
+   <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="../index.html">Marina Kovaleva</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="label nav-link" href="../index.html#projects">Projects</a></li>
+          <li><a class="label nav-link" href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="article article--bidnoroff">
+      <div class="container">
+        <a class="text-link article__back" href="../index.html#projects">← All projects</a>
+
+        <p class="label article__meta">Semester Project 2 · Vanilla JS</p>
+        <h1 class="article__title">BidNoroff</h1>
+        <p class="article__lead">An auction site where Noroff students list items, bid with credits and follow live countdowns. I planned, designed and built it on my own for Semester Project 2.</p>
+
+        <div class="article__actions">
+          <a class="button button--primary" href="https://marina-kovaleva-sp-2-jan-25-ft.vercel.app/" target="_blank" rel="noopener noreferrer">
+            Live site <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
+          </a>
+          <a class="button button--secondary" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT#readme" target="_blank" rel="noopener noreferrer">
+            README on GitHub <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
+          </a>
+          <button class="button button--secondary" type="button" data-copy-link>Copy link</button>
+          <p class="article__copy-status" role="status" data-copy-status></p>
+        </div>
+
+        <!-- figure -->
+        <figure class="article__figure">
+          <img class="article__image" src="../images/bidnoroff-article.webp" alt="BidNoroff listing page with bids and a countdown on a laptop and a phone" width="1600" height="1000">
+          <figcaption>A listing on desktop and mobile: images, current bid, countdown and bid form.</figcaption>
+        </figure>
+
+        <!-- body -->
+        <div class="article__body">
+          <h2>About the project</h2>
+          <p>BidNoroff is a single-page application on the Noroff Auction API. Anyone can browse and search listings. After registering with a Noroff email, users get credits, create listings with images and a deadline, and bid on other people’s items. Each listing shows a live countdown and the bid history.</p>
+          <p>The profile page shows a user’s listings, the bids they placed and the auctions they won, and users can change their bio, avatar and banner. I planned the work on a Kanban board and designed the style guide and prototype in Figma before writing code.</p>
+          <p>Built with Vanilla JavaScript (ES modules), Tailwind CSS, Vite and the Noroff API.</p>
+
+          <h2>What I improved</h2>
+          <p>After the teacher’s feedback I made these changes for Portfolio 2:</p>
+          <ul>
+            <li>The API client now merges custom headers instead of overwriting them (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/ac49057971ba604df0bdcece977c2202b9e40c4d" target="_blank" rel="noopener noreferrer">commit ac49057<span class="sr-only"> (opens in a new tab)</span></a>).</li>
+            <li>Empty or invalid JSON responses no longer break the app (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/b5246167e34ba1809f7cabd4043cf5e5bdbe6e97" target="_blank" rel="noopener noreferrer">commit b524616<span class="sr-only"> (opens in a new tab)</span></a>).</li>
+            <li>Requests stop after 10 seconds instead of waiting forever (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/afad5ae602c89e77305e58907e2823d7f6e973c9" target="_blank" rel="noopener noreferrer">commit afad5ae<span class="sr-only"> (opens in a new tab)</span></a>).</li>
+            <li>The README screenshot went from 1.63 MB to 120 KB (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/5ac899f9064185eb218ddabf26d9acaf72916bf0" target="_blank" rel="noopener noreferrer">commit 5ac899f<span class="sr-only"> (opens in a new tab)</span></a>).</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </main>
+   <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Marina Kovaleva</p>
+    </div>
+  </footer>
+</body>
+</html>
