@@ -440,6 +440,10 @@ a {
   --project-color: var(--color-social-app);
 }
 
+.article--modo {
+  --project-color: var(--color-modo);
+}
+
 .article__back {
   display: inline-block;
   margin-bottom: var(--space-8);
