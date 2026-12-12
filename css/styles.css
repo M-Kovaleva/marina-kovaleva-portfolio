@@ -17,7 +17,7 @@
   /* Typography */
   --font-heading: "Fraunces", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
-  --text-display: clamp(4rem, 11vw, 7.5rem);
+  --text-display: clamp(2.75rem, 15vw, 7.5rem);
   --text-h1: clamp(2.25rem, 5vw, 3rem);
   --text-h2: clamp(1.5rem, 3vw, 1.75rem);
   --text-h3: 1.25rem;
@@ -160,4 +160,58 @@ a {
 
 .nav-link:hover {
   border-bottom-color: currentColor;
+}
+
+/* Hero */
+.hero {
+  padding-block: var(--space-12) var(--space-16);
+}
+
+.hero__inner {
+  display: grid;
+  gap: var(--space-8);
+  align-items: end;
+}
+
+.hero__title {
+  color: var(--color-brick);
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.hero__title span,
+.hero__role span {
+  display: block;
+}
+
+.hero__role {
+  margin-top: var(--space-8);
+  color: var(--color-brick);
+}
+
+.hero__portrait {
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+/* Two columns only where the name still fits next to the portrait */
+@media (min-width: 64rem) {
+  .hero {
+    --text-display: clamp(4rem, 10vw, 7.5rem);
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr auto;
+    gap: var(--space-16);
+  }
+
+  .hero__portrait {
+    width: 20rem;
+  }
 }
