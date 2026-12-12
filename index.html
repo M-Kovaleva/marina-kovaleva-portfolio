@@ -11,36 +11,22 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/styles.css">
-  <script src="index.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="header-container">
-      <h1 class="logo">Marina Kovaleva</h1>
-      <!-- Desktop Navigation -->
-      <nav class="nav-desktop">
-        <ul>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="#contact">Documents</a></li>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="index.html">Marina Kovaleva</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="label nav-link" href="#projects">Projects</a></li>
+          <li><a class="label nav-link" href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <!-- Hamburger Button -->
-      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
     </div>
-    <!-- Mobile Menu -->
-    <nav class="mobile-menu" id="mobileMenu">
-      <button class="close-menu" id="closeMenuBtn" aria-label="Close menu">&times;</button>
-        <ul>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="#contact">Documents</a></li>
-        </ul>
-    </nav>
   </header>
-  <main>
+  <main id="main">
     <!-- Profile photo and description -->
     <section class="description">
       <div class="profile-image-container">
