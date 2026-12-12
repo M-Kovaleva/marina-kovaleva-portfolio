@@ -444,6 +444,10 @@ a {
   --project-color: var(--color-modo);
 }
 
+.article--bidnoroff {
+  --project-color: var(--color-bidnoroff);
+}
+
 .article__back {
   display: inline-block;
   margin-bottom: var(--space-8);
