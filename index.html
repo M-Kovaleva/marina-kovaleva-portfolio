@@ -37,104 +37,38 @@
         <img class="hero__portrait" src="images/portrait.webp" alt="Portrait of Marina Kovaleva" width="320" height="427">
       </div>
     </section>
-    <section id="projects">
-      <div class="projects-header">
-        <h1>Featured Projects</h1>
-        <p>
-          A selection of my recent work showcasing my skills in frontend development, 
-          UI/UX design, and problem-solving.
-        </p>
-      </div>
-      <div class="project-cards">
-        <!-- First project card -->
-        <div class="project-card">
-          <img src="assets/first-project.png" alt="Rainy days project screenshot">
-          <div class="project-card-header">
-            <h2>Rainy Days</h2>
-          </div>
-          <p>
-            Rainy Days is my first project, developed primarily on HTML and CSS. 
-            I created a website where customers can shop rain jackets.
-          </p>
-          <div class="tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Javascript</span>
-          </div>
-          <div class="button-container">
-            <a href="https://github.com/M-Kovaleva/html-css-marina-kovaleva">
-              <button class="white-button no-wrap-text">
-                <img src="assets/github-black.svg" alt="GitHub logo">
-                <span>Repository Link</span>
-              </button>
-            </a>
-            <a href="https://m-kovaleva.github.io/html-css-marina-kovaleva/">
-              <button class="black-button no-wrap-text">
-                <img src="assets/link-white.svg" alt="Link icon">
-                <span>Live Link</span>
-              </button>
-            </a>
-          </div>
-        </div>
-       <!-- Second project card -->
-        <div class="project-card">
-          <img src="assets/second-project.png" alt="Community science project screenshot">
-          <div class="project-card-header">
-            <h2>Newton</h2>
-          </div>
-          <p>
-            Newton is my second project as a front end developer, where I created 
-            a website for the local Community Science Museum using only HTML and CSS.
-          </p>
-          <div class="tags">
-            <span>HTML</span>
-            <span>CSS</span>
-          </div>
-          <div class="button-container">
-            <a href="https://github.com/M-Kovaleva/sp1_marina_kovaleva">
-              <button class="white-button no-wrap-text">
-                <img src="assets/github-black.svg" alt="GitHub logo">
-                <span>Repository Link</span>
-              </button>
-            </a>
-            <a href="https://m-kovaleva.github.io/sp1_marina_kovaleva/">
-              <button class="black-button no-wrap-text">
-                <img src="assets/link-white.svg" alt="Link icon">
-                <span>Live Link</span>
-              </button>
-            </a>
-          </div>
-        </div>
-       <!-- Third project card -->
-        <div class="project-card">
-          <img src="assets/third-project.png" alt="Modo project screenshot">
-          <div class="project-card-header">
-            <h2>Modo</h2>
-          </div>
-          <p>
-            Modo is my year-end project exam: building a clean, modern e-commerce website 
-            using what I have learned in HTML, CSS, and JavaScript so far.
-          </p>
-          <div class="tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Javascript</span>
-          </div>
-          <div class="button-container">
-            <a href="https://github.com/M-Kovaleva/marina-kovaleva-PE1-JAN25FT">
-              <button class="white-button no-wrap-text">
-                <img src="assets/github-black.svg" alt="GitHub logo">
-                <span>Repository Link</span>
-              </button>
-            </a>
-            <a href="https://m-kovaleva.github.io/marina-kovaleva-PE1-JAN25FT/">
-              <button class="black-button no-wrap-text">
-                <img src="assets/link-white.svg" alt="Link icon">
-                <span>Live Link</span>
-              </button>
-            </a>
-          </div>
-        </div>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="label section-label" id="projects-title">Selected projects</h2>
+        <ul class="project-list">
+          <li class="project-card project-card--social-app">
+            <img class="project-card__image" src="images/social-app.webp" alt="Social App on desktop and mobile" width="640" height="400" loading="lazy">
+            <h3 class="label project-card__title">
+              <a class="project-card__link" href="projects/social-app.html">Social App</a>
+            </h3>
+            <p class="project-card__meta">CSS Frameworks · Tailwind CSS</p>
+            <p class="project-card__teaser">A social media app in Tailwind CSS: mobile-first, dark mode and clean templates.</p>
+            <span class="project-card__more" aria-hidden="true">Read more →</span>
+          </li>
+          <li class="project-card project-card--modo">
+            <img class="project-card__image" src="images/modo.webp" alt="Modo gift shop on desktop and mobile" width="640" height="400" loading="lazy">
+            <h3 class="label project-card__title">
+              <a class="project-card__link" href="projects/modo.html">Modo</a>
+            </h3>
+            <p class="project-card__meta">JavaScript Frameworks · React</p>
+            <p class="project-card__teaser">A React and TypeScript gift shop with a cart that survives broken saved data.</p>
+            <span class="project-card__more" aria-hidden="true">Read more →</span>
+          </li>
+          <li class="project-card project-card--bidnoroff">
+            <img class="project-card__image" src="images/bidnoroff.webp" alt="BidNoroff auction site on desktop and mobile" width="640" height="400" loading="lazy">
+            <h3 class="label project-card__title">
+              <a class="project-card__link" href="projects/bidnoroff.html">BidNoroff</a>
+            </h3>
+            <p class="project-card__meta">Semester Project 2 · Vanilla JS</p>
+            <p class="project-card__teaser">A Vanilla JS auction site with a safer API client: no lost headers, no endless waits.</p>
+            <span class="project-card__more" aria-hidden="true">Read more →</span>
+          </li>
+        </ul>
       </div>
     </section>
     <section id="contact" class="contact-section">
