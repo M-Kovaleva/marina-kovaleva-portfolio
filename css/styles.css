@@ -379,3 +379,45 @@ a {
   }
 }
 
+/* Contact */
+.contact__title {
+  color: var(--color-brick);
+  font-size: clamp(2.5rem, 10vw, 5rem);
+  line-height: var(--leading-display);
+  text-transform: uppercase;
+}
+
+.contact__title span {
+  display: block;
+}
+
+.contact__intro {
+  max-width: 36rem;
+  margin-top: var(--space-6);
+}
+
+.contact__email {
+  display: inline-block;
+  margin-top: var(--space-8);
+  font-family: var(--font-heading);
+  font-size: var(--text-h2);
+  font-weight: 600;
+  text-underline-offset: 6px;
+  overflow-wrap: anywhere;
+}
+
+.contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact__files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+}
