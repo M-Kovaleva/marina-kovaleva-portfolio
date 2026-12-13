@@ -45,13 +45,15 @@
             <p class="article__lead">A social media app where people share posts with images and follow each other. I first built it in Vanilla JavaScript and plain CSS, then restyled it with Tailwind CSS for the CSS Frameworks course.</p>
 
             <div class="article__actions">
-              <a class="button button--primary" href="https://marina-kovaleva-js2.vercel.app/" target="_blank" rel="noopener noreferrer">
-                Live site <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
-              </a>
-              <a class="button button--secondary" href="https://github.com/M-Kovaleva/marina-kovaleva-js2#readme" target="_blank" rel="noopener noreferrer">
+              <div class="article__buttons">
+                <a class="button button--primary" href="https://marina-kovaleva-js2.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Live site <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
+                </a>
+                <button class="button button--secondary" type="button" data-copy-link>Copy link</button>
+              </div>
+              <a class="text-link article__readme" href="https://github.com/M-Kovaleva/marina-kovaleva-js2#readme" target="_blank" rel="noopener noreferrer">
                 README on GitHub <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
               </a>
-              <button class="button button--secondary" type="button" data-copy-link>Copy link</button>
               <p class="article__copy-status" role="status" data-copy-status></p>
             </div>
           </div>
