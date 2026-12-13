@@ -238,6 +238,17 @@ a {
   padding-block: var(--space-16);
 }
 
+/* On narrow screens two sections next to each other share one gap */
+.section + .section {
+  padding-top: 0;
+}
+
+@media (min-width: 64rem) {
+  .section + .section {
+    padding-top: var(--space-16);
+  }
+}
+
 .section-label {
   margin-bottom: var(--space-8);
   color: var(--color-stone);
