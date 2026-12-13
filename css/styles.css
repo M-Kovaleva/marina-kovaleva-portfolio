@@ -472,6 +472,22 @@ a {
   margin-top: var(--space-8);
 }
 
+
+/* Two columns on wide screens: why to write on the left, how on the right */
+@media (min-width: 64rem) {
+  .contact .container {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: var(--space-16);
+    align-items: end;
+  }
+
+  .contact__actions {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+}
+
 /* Footer */
 .site-footer {
   padding-block: var(--space-8);
