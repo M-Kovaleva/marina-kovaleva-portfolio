@@ -1,59 +1,73 @@
-# Project Title
-👋 Portfolio - Marina Kovaleva
+# Marina Kovaleva — Portfolio
 
-## Screenshot
-![Project Screenshot](./assets/project-screenshot.png)
+A multipage portfolio website that presents three of my front-end projects, each with its own article page.
 
-Welcome to my Portfolio! This project showcases the work I’ve done as a front-end development student in my first year. Here, you will find three of the projects I’ve built so far, demonstrating my growing skills in HTML, CSS, and JavaScript.
+![Portfolio home page](./images/readme-screenshot.webp)
 
-## Description
-- Showcase of My Work: A collection of three different projects I've built as part of my learning journey.
-- Responsive Design: My portfolio is designed to be fully responsive, meaning it looks great on both mobile and desktop devices.
-- Project Details: For each project, you can explore the details, the technologies used, and links to live demos or GitHub repositories.
-- Clean and Modern Layout: A minimalistic and clean design to highlight the projects and make navigation intuitive.
+## Links
 
-Projects Featured in My Portfolio:
-1. Rainy Days - Online Shopping Website
-Description: My first project, developed primarily on HTML and CSS. I created a website where customers can shop rain jackets.
+- **Live site:** [m-kovaleva.github.io/marina-kovaleva-portfolio](https://m-kovaleva.github.io/marina-kovaleva-portfolio/)
+- **Repository:** [github.com/M-Kovaleva/marina-kovaleva-portfolio](https://github.com/M-Kovaleva/marina-kovaleva-portfolio)
 
-2. Newton - Community Science Museum
-Description: My second project as a front end developer, where I created a website for the local Community Science Museum using only HTML and CSS.
+## Features
 
-3. Modo - Online Shopping Website
-Description: My year-end project exam: building a clean, modern e-commerce website using what I have learned in HTML, CSS, and JavaScript so far.
+- Home page with a hero, three project teaser cards and a contact section
+- One article page per project: image with caption, live site and README links, description and improvements with commit links
+- Copy link button on every article page
+- CV and cover letter available for download
+- Responsive layout from 320 px, mobile-first
+- Accessible markup: skip link, visible focus, semantic landmarks, screen-reader text for links that open in a new tab
+- Optimised WebP images, all under 200 KB
 
+## Projects
+
+| Project    | Course                | Article                                                                                         |
+| ---------- | --------------------- | ----------------------------------------------------------------------------------------------- |
+| Social App | CSS Frameworks        | [Read](https://m-kovaleva.github.io/marina-kovaleva-portfolio/projects/social-app.html)         |
+| Modo       | JavaScript Frameworks | [Read](https://m-kovaleva.github.io/marina-kovaleva-portfolio/projects/modo.html)               |
+| BidNoroff  | Semester Project 2    | [Read](https://m-kovaleva.github.io/marina-kovaleva-portfolio/projects/bidnoroff.html)      
 ---
 
-## Built With
-List the main tools and technologies used in this project:
+## Prerequisites
+
+- A modern browser
+- [VS Code](https://code.visualstudio.com/) with the Live Server extension, or Node.js to run `npx serve`
+
+## Getting Started
+
+### Installation
+
+```bash
+git clone https://github.com/M-Kovaleva/marina-kovaleva-portfolio.git
+cd marina-kovaleva-portfolio
+```
+
+### Running the project
+
+The site has no build step. Open `index.html` with Live Server, or run:
+
+```bash
+npx serve .
+```
+## Project structure
+
+```
+├── index.html        — home page
+├── projects/         — one article page per project
+├── css/styles.css    — design tokens and all styles
+├── js/main.js        — copy link button
+├── images/           — WebP images
+└── files/            — CV and cover letter
+```
+
+## Technologies
 
 - HTML
-- CSS
-- JS
----
+- CSS (custom properties, no framework)
+- JavaScript
+- Figma (style guide)
+- GitHub Pages (hosting)
 
-## Installation
+## Author
 
-Follow these steps to get a copy of the project running locally:
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/M-Kovaleva/marina-kovaleva-portfolio
-   ```
-
-2. Open the repository:
-   ```bash
-   cd your-repo-name
-   ```
-3. Run Live Server
-
-Link to deployed web application: https://m-kovaleva.github.io/marina-kovaleva-portfolio/
-
-## License
-
-MIT License
-
-## Contact
-Marina Kovaleva - owlet.savvina@gmail.com
-Project Link: [https://github.com/M-Kovaleva/marina-kovaleva-portfolio](https://github.com/M-Kovaleva/marina-kovaleva-portfolio)
-
+Marina Kovaleva — [GitHub](https://github.com/M-Kovaleva) ; [owlet.savvina@gmail.com](mailto:owlet.savvina@gmail.com)
