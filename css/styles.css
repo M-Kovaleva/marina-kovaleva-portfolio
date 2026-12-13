@@ -153,13 +153,14 @@ a {
 .nav-link {
   display: inline-block;
   padding-block: var(--space-1);
-  border-bottom: 2px solid transparent;
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px
+    no-repeat;
   color: var(--color-brick);
   text-decoration: none;
 }
 
 .nav-link:hover {
-  border-bottom-color: currentColor;
+  background-size: 100% 2px;
 }
 
 /* Hero */
