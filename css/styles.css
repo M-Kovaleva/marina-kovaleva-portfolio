@@ -214,6 +214,8 @@ a {
   height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
+  /* Calm the bright red so it sits closer to the brick headings */
+  filter: saturate(0.8);
 }
 
 /* Two columns only where the name still fits next to the portrait */
