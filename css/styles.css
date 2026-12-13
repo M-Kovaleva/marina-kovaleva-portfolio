@@ -300,8 +300,7 @@ a {
 }
 
 .project-card__title {
-  font-family: var(--font-body);
-  line-height: var(--leading-body);
+  font-size: var(--text-h3);
 }
 
 /* The title link covers the whole card, so the card is one link */
