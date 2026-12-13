@@ -2,9 +2,7 @@
 
 A multipage portfolio website that presents three of my front-end projects, each with its own article page.
 
-## Screenshot
-
-![Social App: a post page in light mode on desktop and the feed in dark mode on mobile](./public/social-app-readme.webp)
+![Portfolio home page](./images/readme-screenshot.webp)
 
 ## Links
 
