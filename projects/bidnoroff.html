@@ -35,11 +35,11 @@
         <div class="article__intro">
           <figure class="article__figure">
             <img class="article__image" src="../images/bidnoroff-article.webp" alt="BidNoroff listing page with bids and a countdown on a laptop and a phone" width="1600" height="1000">
-            <figcaption>A listing on desktop and mobile: images, current bid, countdown and bid form.</figcaption>
+            <figcaption>A listing on desktop and home page on mobile.</figcaption>
           </figure>
 
           <div class="article__header">
-            <p class="label article__meta">Semester Project 2 · Vanilla JS</p>
+            <p class="label article__meta">Semester Project 2 - Vanilla JS</p>
             <h1 class="article__title">BidNoroff</h1>
             <p class="article__lead">An auction site where Noroff students list items, bid with credits and follow live countdowns. I planned, designed and built it on my own for Semester Project 2.</p>
 
@@ -59,18 +59,27 @@
         </div>
         <div class="article__body">
           <h2>About the project</h2>
-          <p>BidNoroff is a single-page application on the Noroff Auction API. Anyone can browse and search listings. After registering with a Noroff email, users get credits, create listings with images and a deadline, and bid on other people’s items. Each listing shows a live countdown and the bid history.</p>
-          <p>The profile page shows a user’s listings, the bids they placed and the auctions they won, and users can change their bio, avatar and banner. I planned the work on a Kanban board and designed the style guide and prototype in Figma before writing code.</p>
-          <p>Built with Vanilla JavaScript (ES modules), Tailwind CSS, Vite and the Noroff API.</p>
+          <p>BidNoroff is an auction site where Noroff students buy and sell items with credits. It was my Semester Project, and I did every part of it alone: planning, design, development and testing.</p>
 
-          <h2>What I improved</h2>
-          <p>After the teacher’s feedback I made these changes for Portfolio 2:</p>
+          <h2>Features</h2>
           <ul>
-            <li>The API client now merges custom headers instead of overwriting them (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/ac49057971ba604df0bdcece977c2202b9e40c4d" target="_blank" rel="noopener noreferrer">commit ac49057<span class="sr-only"> (opens in a new tab)</span></a>).</li>
-            <li>Empty or invalid JSON responses no longer break the app (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/b5246167e34ba1809f7cabd4043cf5e5bdbe6e97" target="_blank" rel="noopener noreferrer">commit b524616<span class="sr-only"> (opens in a new tab)</span></a>).</li>
-            <li>Requests stop after 10 seconds instead of waiting forever (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/afad5ae602c89e77305e58907e2823d7f6e973c9" target="_blank" rel="noopener noreferrer">commit afad5ae<span class="sr-only"> (opens in a new tab)</span></a>).</li>
-            <li>The README screenshot went from 1.63 MB to 120 KB (<a class="text-link" href="https://github.com/M-Kovaleva/Marina-Kovaleva-SP2-JAN25FT/commit/5ac899f9064185eb218ddabf26d9acaf72916bf0" target="_blank" rel="noopener noreferrer">commit 5ac899f<span class="sr-only"> (opens in a new tab)</span></a>).</li>
+            <li>Browse and search listings without an account</li>
+            <li>Register with a Noroff student email and get credits to bid with</li>
+            <li>Create, edit and delete listings with images and an end date</li>
+            <li>Bid on other users' listings, with a live countdown and bid history</li>
+            <li>A profile with tabs for your listings, bids and wins; edit your bio, avatar and banner</li>
+            <li>Your credit balance always visible in the header</li>
           </ul>
+
+          <h2>How I built it</h2>
+          <ul>
+            <li>Planning on a GitHub Projects board, with a sitemap and a look at eBay, Catawiki, Etsy and Tise</li>
+            <li>A mood board, <a class="text-link" href="https://www.figma.com/design/egDQFbEKpnZmI5OqO7PONM/Marina-Kovaleva-SP2-JAN25FT?node-id=7-125" target="_blank" rel="noopener noreferrer">style guide and prototypes in Figma<span class="sr-only"> (opens in a new tab)</span></a> before writing code</li>
+            <li>A vanilla JavaScript single-page app with a custom router and one API client for the Noroff Auction API</li>
+            <li>One shared validation module, so all five forms show errors the same way</li>
+            <li>A test plan for each page and an accessibility check with WAVE</li>
+          </ul>
+          <p>Built with JavaScript, Tailwind CSS, Vite and the Noroff API.</p>
         </div>
       </div>
     </article>

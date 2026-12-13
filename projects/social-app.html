@@ -40,7 +40,7 @@
           </figure>
 
           <div class="article__header">
-            <p class="label article__meta">CSS Frameworks · Tailwind CSS</p>
+            <p class="label article__meta">CSS Frameworks - Tailwind CSS</p>
             <h1 class="article__title">Social App</h1>
             <p class="article__lead">A social media app where people share posts with images and follow each other. I first built it in Vanilla JavaScript and plain CSS, then restyled it with Tailwind CSS for the CSS Frameworks course.</p>
 
@@ -61,18 +61,26 @@
 
         <div class="article__body">
           <h2>About the project</h2>
-          <p>Social App is a single-page application on the Noroff Social API. Users register with a Noroff email, log in, and see a feed of posts with search and pagination. They can create, edit and delete their own posts, visit other profiles and follow or unfollow people.</p>
-          <p>For the CSS Frameworks course I rebuilt the styles with Tailwind CSS 4. The layout is mobile-first with a hamburger menu, there is a dark mode toggle that remembers the choice, and repeated patterns such as buttons and cards are reusable component classes.</p>
-          <p>Built with Vanilla JavaScript (ES modules), Tailwind CSS, Vite and Jest.</p>
+          <p>Social App is a social media platform for Noroff students. It started as my JavaScript course assignment: a single-page application in vanilla JavaScript on the Noroff Social API. In the CSS Frameworks course I restyled the whole app with Tailwind CSS.</p>
 
-          <h2>What I improved</h2>
-          <p>After the teacher’s feedback and my own review I made these changes for Portfolio 2:</p>
+          <h2>Features</h2>
           <ul>
-            <li>Merged the Tailwind version into the main branch, so the live site now shows it and the New Post button is visible on desktop (<a class="text-link" href="https://github.com/M-Kovaleva/marina-kovaleva-js2/commit/3ef75411c626b303878993b989e14502e8d3cf6f" target="_blank" rel="noopener noreferrer">commit 3ef7541<span class="sr-only"> (opens in a new tab)</span></a>).</li>
-            <li>Moved the page markup out of long JavaScript strings into separate HTML files (<a class="text-link" href="https://github.com/M-Kovaleva/marina-kovaleva-js2/commit/b4c1108" target="_blank" rel="noopener noreferrer">commit b4c1108<span class="sr-only"> (opens in a new tab)</span></a>).</li>
-            <li>Fixed the tests that broke after the Tailwind change (<a class="text-link" href="https://github.com/M-Kovaleva/marina-kovaleva-js2/commit/8febf5b5800a9412df8cc772c724dd0892fec72d" target="_blank" rel="noopener noreferrer">commit 8febf5b<span class="sr-only"> (opens in a new tab)</span></a>).</li>
-            <li>Gave the search field an accessible name and made pagination a navigation landmark (<a class="text-link" href="https://github.com/M-Kovaleva/marina-kovaleva-js2/commit/e7336c465e272756ca1a8ab7bcee3b3ecbb25099" target="_blank" rel="noopener noreferrer">commit e7336c4<span class="sr-only"> (opens in a new tab)</span></a>).</li>
+            <li>Register and log in with a Noroff student email</li>
+            <li>A feed of posts with search and pagination</li>
+            <li>A page for each post; create, edit and delete your own posts</li>
+            <li>Profiles with posts, followers and following; follow and unfollow other users</li>
+            <li>Light and dark mode that remembers your choice</li>
+            <li>A mobile-first layout with a hamburger menu</li>
           </ul>
+
+          <h2>How I built it</h2>
+          <ul>
+            <li>A custom router on the History API: clean URLs, protected pages for logged-in users and a 404 page</li>
+            <li>One API client for every request, so login tokens and the API key are added in one place</li>
+            <li>ES6 modules, JSDoc comments, ESLint and Prettier, and Jest tests</li>
+            <li>A Tailwind CSS theme with an orange brand palette and the DM Sans font</li>
+          </ul>
+          <p>Built with JavaScript, Tailwind CSS, Vite and Jest.</p>
         </div>
       </div>
     </article>
