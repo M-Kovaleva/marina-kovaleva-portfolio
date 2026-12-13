@@ -13,3 +13,30 @@ if (copyButton && copyStatus) {
     }
   });
 }
+
+// Fade blocks in when they scroll into view
+const revealItems = document.querySelectorAll(
+  ".project-card, .contact .container, .article__body",
+);
+const motionOK = window.matchMedia(
+  "(prefers-reduced-motion: no-preference)",
+).matches;
+
+if (motionOK && "IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15 },
+  );
+
+  revealItems.forEach((item) => {
+    item.classList.add("reveal");
+    observer.observe(item);
+  });
+}
