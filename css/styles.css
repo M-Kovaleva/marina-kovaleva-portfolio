@@ -481,7 +481,7 @@ a {
 
 /* Article */
 .article {
-  padding-block: var(--space-12) var(--space-16);
+  padding-block: var(--space-8) var(--space-16);
 }
 
 .article--social-app {
@@ -597,6 +597,10 @@ a {
 
 /* Article: image next to the text on wide screens */
 @media (min-width: 64rem) {
+  .article {
+    padding-top: var(--space-12);
+  }
+
   .article__intro {
     grid-template-columns: 3fr 2fr;
     align-items: center;
