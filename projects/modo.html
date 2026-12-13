@@ -41,7 +41,7 @@
           <div class="article__header">
             <p class="label article__meta">JavaScript Frameworks - React</p>
             <h1 class="article__title">Modo</h1>
-            <p class="article__lead">An online gift shop built with React and TypeScript. Users browse a catalog from a live API, search products, fill a cart and finish a mock checkout.</p>
+            <p class="article__lead">An online shop for exclusive gifts, from the product catalog to checkout.</p>
 
             <div class="article__actions">
               <div class="article__buttons">
@@ -58,29 +58,34 @@
           </div>
         </div>
 
-        <div class="article__body">
-          <h2>About the project</h2>
-          <p>Modo is an online shop for exclusive gifts. I built it for the JavaScript Frameworks course with React and TypeScript, using the Noroff Online Shop API for products.</p>
+                <div class="article__body">
+          <section>
+            <h2>About the project</h2>
+            <p>I built Modo for the JavaScript Frameworks course with React and TypeScript. Products, prices and reviews come from the Noroff Online Shop API.</p>
+          </section>
 
-          <h2>Features</h2>
-          <ul>
-            <li>A product grid with images, ratings, prices and discount stickers</li>
-            <li>Search from the home page</li>
-            <li>A product page with description, tags, reviews and an Add to cart button</li>
-            <li>A cart with quantities, a total and an item count in the header</li>
-            <li>A checkout success page that empties the cart</li>
-            <li>A contact form with validation for every field</li>
-            <li>A layout that works on desktop, tablet and mobile</li>
-          </ul>
+          <section>
+            <h2>Features</h2>
+            <ul>
+              <li>A product grid with images, ratings, prices and discount stickers</li>
+              <li>Search from the home page</li>
+              <li>A product page with description, tags, reviews and an Add to cart button</li>
+              <li>A cart with quantities, a total and an item count in the header</li>
+              <li>A checkout success page that empties the cart</li>
+              <li>A contact form with validation for every field</li>
+              <li>A layout that works on desktop, tablet and mobile</li>
+            </ul>
+          </section>
 
-          <h2>How I built it</h2>
-          <ul>
-            <li>Strict TypeScript types for products, reviews, API responses and the cart</li>
-            <li>The cart lives in React Context, so any component can use it, and it is saved in localStorage</li>
-            <li>Reusable components such as StarRating, PriceTag and FormField, and one useFetch hook for loading and error states</li>
-            <li>React Router for the pages and Bootstrap 5, restyled through its CSS variables</li>
-          </ul>
-          <p>Built with React, TypeScript, React Router, Bootstrap and Vite.</p>
+          <section>
+            <h2>How I built it</h2>
+            <ul>
+              <li>Strict TypeScript types for products, reviews, API responses and the cart</li>
+              <li>The cart lives in React Context, so any component can use it, and it is saved in localStorage</li>
+              <li>Reusable components such as StarRating, PriceTag and FormField, and one useFetch hook for loading and error states</li>
+              <li>React Router for the pages and Bootstrap 5, restyled through its CSS variables</li>
+            </ul>
+          </section>
         </div>
       </div>
     </article>
