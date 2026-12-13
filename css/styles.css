@@ -414,14 +414,16 @@ a {
 }
 
 .contact__email,
-.contact__links .text-link {
+.contact__links .text-link ,
+.article__readme {
   background: linear-gradient(currentColor, currentColor) left bottom / 0 2px
     no-repeat;
   text-decoration: none;
 }
 
 .contact__email:hover,
-.contact__links .text-link:hover {
+.contact__links .text-link:hover ,
+.article__readme:hover {
   background-size: 100% 2px;
 }
 
@@ -494,10 +496,25 @@ a {
 
 .article__actions {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-4);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
   margin-top: var(--space-8);
+}
+
+/* Two buttons of equal width: side by side when they fit, stacked on small phones */
+.article__buttons {
+  display: grid;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+@media (min-width: 22.5rem) {
+  .article__buttons {
+    grid-auto-columns: 1fr;
+    grid-auto-flow: column;
+    width: auto;
+  }
 }
 
 .article__copy-status {
@@ -613,6 +630,7 @@ a {
   .nav-link,
   .contact__email,
   .contact__links .text-link,
+  .article__readme,
   .project-card__more,
   .article__back {
     transition: background-size 0.3s ease;
