@@ -181,7 +181,7 @@ a {
 
 /* Hero */
 .hero {
-  padding-block: var(--space-12) var(--space-16);
+  padding-block: var(--space-12) 0;
 }
 
 .hero__inner {
@@ -220,6 +220,7 @@ a {
 @media (min-width: 64rem) {
   .hero {
     --text-display: clamp(4rem, 10vw, 7.5rem);
+    padding-bottom: var(--space-16);
   }
 
   .hero__inner {
