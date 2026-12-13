@@ -306,15 +306,15 @@ a {
 }
 
 .project-card__more {
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px
+    no-repeat;
   color: var(--color-brick);
   font-size: var(--text-small);
   font-weight: 500;
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .project-card:hover .project-card__more {
-  text-decoration-thickness: 2px;
+  background-size: 100% 2px;
 }
 
 /* Screen-reader-only text */
@@ -412,6 +412,18 @@ a {
   overflow-wrap: anywhere;
 }
 
+.contact__email,
+.contact__links .text-link {
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px
+    no-repeat;
+  text-decoration: none;
+}
+
+.contact__email:hover,
+.contact__links .text-link:hover {
+  background-size: 100% 2px;
+}
+
 .contact__links {
   display: flex;
   flex-wrap: wrap;
@@ -456,6 +468,13 @@ a {
 .article__back {
   display: inline-block;
   margin-bottom: var(--space-8);
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px
+    no-repeat;
+  text-decoration: none;
+}
+
+.article__back:hover {
+  background-size: 100% 2px;
 }
 
 .article__meta {
@@ -590,7 +609,11 @@ a {
   }
 
   /* On hover */
-  .nav-link {
+  .nav-link,
+  .contact__email,
+  .contact__links .text-link,
+  .project-card__more,
+  .article__back {
     transition: background-size 0.3s ease;
   }
 
