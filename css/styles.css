@@ -306,8 +306,8 @@ a {
 }
 
 .project-card__more {
-  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px
-    no-repeat;
+  align-self: flex-start;
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
   color: var(--color-brick);
   font-size: var(--text-small);
   font-weight: 500;
