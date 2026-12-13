@@ -538,3 +538,67 @@ a {
     gap: var(--space-12);
   }
 }
+
+
+/* Motion: only for people who have not asked to reduce it */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+  }
+
+  /* On page load */
+  .hero__title,
+  .hero__role,
+  .hero__portrait,
+  .article__figure,
+  .article__header {
+    animation: fade-up 0.8s ease-out both;
+  }
+
+  .hero__role {
+    animation-delay: 0.15s;
+  }
+
+  .hero__portrait,
+  .article__header {
+    animation-delay: 0.3s;
+  }
+
+  /* On scroll: js/main.js adds .reveal and then .is-visible */
+  .reveal {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    transition:
+      opacity 0.8s ease-out,
+      transform 0.8s ease-out;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .project-card:nth-child(2) {
+    transition-delay: 0.1s;
+  }
+
+  .project-card:nth-child(3) {
+    transition-delay: 0.2s;
+  }
+
+  /* On hover */
+  .nav-link {
+    transition: background-size 0.3s ease;
+  }
+
+  .project-card__image {
+    transition: transform 0.5s ease;
+  }
+
+  .project-card:hover .project-card__image {
+    transform: scale(1.04);
+  }
+}
