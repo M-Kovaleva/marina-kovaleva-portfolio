@@ -256,14 +256,19 @@ a {
   --project-color: var(--color-bidnoroff);
 }
 
-.project-card__image {
-  width: 100%;
-  height: auto;
+.project-card__media {
+  overflow: hidden;
   margin-bottom: var(--space-2);
   border-top: 5px solid var(--project-color);
-  background-color: var(--color-sand);
   aspect-ratio: 16 / 10;
   object-fit: cover;
+}
+
+.project-card__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-color: var(--color-sand);
 }
 
 .project-card__title {
