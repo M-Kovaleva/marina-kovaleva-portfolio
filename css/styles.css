@@ -332,35 +332,36 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
+  gap: var(--space-3);
+  min-height: 3rem;
   padding: var(--space-3) var(--space-6);
-  border: 2px solid transparent;
-  border-radius: var(--radius-control);
+  border: 1px solid var(--color-ink);
+  background-color: transparent;
+  color: var(--color-ink);
   font: inherit;
-  font-size: 0.9375rem;
+  font-size: var(--text-label);
   font-weight: 500;
+  letter-spacing: 0.1em;
   line-height: 1.2;
   text-decoration: none;
+  text-transform: uppercase;
   cursor: pointer;
 }
 
 .button--primary {
+  border-color: var(--color-brick);
   background-color: var(--color-brick);
   color: var(--color-white);
 }
 
 .button--primary:hover {
+  border-color: var(--color-brick-dark);
   background-color: var(--color-brick-dark);
 }
 
-.button--secondary {
-  border-color: var(--color-ink);
-  background-color: transparent;
-  color: var(--color-ink);
-}
-
 .button--secondary:hover {
-  background-color: var(--color-sand);
+  background-color: var(--color-ink);
+  color: var(--color-paper);
 }
 
 .text-link {
@@ -615,6 +616,21 @@ a {
   .project-card__more,
   .article__back {
     transition: background-size 0.3s ease;
+  }
+
+   .button {
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  .button [aria-hidden="true"] {
+    transition: transform 0.3s ease;
+  }
+
+  .button:hover [aria-hidden="true"] {
+    transform: translate(2px, -2px);
   }
 
   .project-card__image {
