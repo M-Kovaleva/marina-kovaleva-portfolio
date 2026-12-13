@@ -33,28 +33,30 @@
       <div class="container">
         <a class="text-link article__back" href="../index.html#projects">← All projects</a>
 
-        <p class="label article__meta">CSS Frameworks · Tailwind CSS</p>
-        <h1 class="article__title">Social App</h1>
-        <p class="article__lead">A social media app where people share posts with images and follow each other. I first built it in Vanilla JavaScript and plain CSS, then restyled it with Tailwind CSS for the CSS Frameworks course.</p>
+        <div class="article__intro">
+          <figure class="article__figure">
+            <img class="article__image" src="../images/social-app-article.webp" alt="Social App feed with search results for “cat” on a laptop and a phone" width="1600" height="1000">
+            <figcaption>The feed on desktop and mobile: search, post cards and the New Post button.</figcaption>
+          </figure>
 
-        <div class="article__actions">
-          <a class="button button--primary" href="https://marina-kovaleva-js2.vercel.app/" target="_blank" rel="noopener noreferrer">
-            Live site <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
-          </a>
-          <a class="button button--secondary" href="https://github.com/M-Kovaleva/marina-kovaleva-js2#readme" target="_blank" rel="noopener noreferrer">
-            README on GitHub <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
-          </a>
-          <button class="button button--secondary" type="button" data-copy-link>Copy link</button>
-          <p class="article__copy-status" role="status" data-copy-status></p>
+          <div class="article__header">
+            <p class="label article__meta">CSS Frameworks · Tailwind CSS</p>
+            <h1 class="article__title">Social App</h1>
+            <p class="article__lead">A social media app where people share posts with images and follow each other. I first built it in Vanilla JavaScript and plain CSS, then restyled it with Tailwind CSS for the CSS Frameworks course.</p>
+
+            <div class="article__actions">
+              <a class="button button--primary" href="https://marina-kovaleva-js2.vercel.app/" target="_blank" rel="noopener noreferrer">
+                Live site <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
+              </a>
+              <a class="button button--secondary" href="https://github.com/M-Kovaleva/marina-kovaleva-js2#readme" target="_blank" rel="noopener noreferrer">
+                README on GitHub <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
+              </a>
+              <button class="button button--secondary" type="button" data-copy-link>Copy link</button>
+              <p class="article__copy-status" role="status" data-copy-status></p>
+            </div>
+          </div>
         </div>
 
-        <!-- figure -->
-        <figure class="article__figure">
-          <img class="article__image" src="../images/social-app-article.webp" alt="Social App feed with search results for “cat” on a laptop and a phone" width="1600" height="1000">
-          <figcaption>The feed on desktop and mobile: search, post cards and the New Post button.</figcaption>
-        </figure>
-
-        <!-- body -->
         <div class="article__body">
           <h2>About the project</h2>
           <p>Social App is a single-page application on the Noroff Social API. Users register with a Noroff email, log in, and see a feed of posts with search and pagination. They can create, edit and delete their own posts, visit other profiles and follow or unfollow people.</p>

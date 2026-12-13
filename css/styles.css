@@ -479,8 +479,13 @@ a {
   font-size: var(--text-small);
 }
 
+.article__intro {
+  display: grid;
+  gap: var(--space-8);
+}
+
 .article__figure {
-  margin: var(--space-12) 0 0;
+  margin: 0;
 }
 
 .article__image {
@@ -517,4 +522,13 @@ a {
 
 .article__body li + li {
   margin-top: var(--space-2);
+}
+
+/* Article: image next to the text on wide screens */
+@media (min-width: 64rem) {
+  .article__intro {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: var(--space-12);
+  }
 }
